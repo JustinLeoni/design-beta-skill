@@ -1,6 +1,6 @@
 ---
 name: design-beta
-description: Estilo de UI "Design Beta" (premium tipo Linear/Raycast/Vercel/Apple): neutro, preciso y de producto real. Úsala al diseñar o revisar interfaces web/app para que se vean caras, limpias y sin clichés de IA.
+description: 'Estilo de UI "Design Beta" (premium tipo Linear/Raycast/Vercel/Apple): neutro, preciso y de producto real. Úsala al diseñar o revisar interfaces web/app para que se vean caras, limpias y sin clichés de IA.'
 ---
 
 # Design Beta
